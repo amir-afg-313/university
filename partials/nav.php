@@ -1,8 +1,9 @@
 <?php
-$current=basename($_SERVER['PHP_SELF']);
+$current=basename($_SERVER['PHP_SELF']);  
 function link_with_lang($file,$lang){
     return $file.'?lang='.urlencode($lang);
 }
+
 ?>
 <header class="site-header">
     <div class="container nav-row" >
