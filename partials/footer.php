@@ -12,7 +12,7 @@
   <li><a class="footer-links icons" href="#"></a><img src="assets/images/icon-instagram.svg" alt=""></li>
 </ul>
 <p class="copyright">
-  Copyright &copy; 2026 by CSstudent,Inc.all rights reserved.
+  Computer Science Academy
 </p>
   </div>
 
@@ -20,7 +20,7 @@
 <p class="footer-heading">Contact us</p>
 <address class="contacts">
   <p>zone number 15, kandahar city Afghanistan</p>
-  <p><a class="footer-links" href="tel:930704238796">+930704238796</a><br>
+  <p><a class="footer-links number" href="tel:930704238796">+930704238796</a><br>
   <a class="footer-links" href="email:ama744946@gmail.com">ama744946@gmail.com</a></p>
 </address>
   </div>
@@ -57,7 +57,7 @@
   </nav>
                                           
 </div>
-<div class="footer-container">
+<div class="footer-container container">
   <p>&copy; <?php echo date("y"); ?> KDRU Computer Science Faculty. All ight reserved.</p>
 </div>
 

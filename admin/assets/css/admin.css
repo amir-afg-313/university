@@ -1,0 +1,141 @@
+:root {
+  --bg: #f8fafc;
+  --border-radius: 24px;
+  --shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  --text: #0f172a;
+  --primary1: #5b2dbf;
+  --primary2: #7a4de0;
+  --primary3: #4721a8;
+  --primary4: #4b1fb4;
+
+  --secondary: #ff8a1f;
+  --secondary2: #6b3dde;
+  --primarybtn: #ff8a1f;
+  --navbar-bg: #ffffff;
+  --links-color: #334155;
+  --accent: #ff7a00;
+  --gold: #f5c542;
+  --background: #f8f5ff;
+  --card: #ffffff;
+  --textdark: #1f1f1f;
+  --textlight: #6b6b6b;
+  --border: #e5dfff;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+   font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Noto Naskh Arabic",
+    Arial,
+    sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.admin-header{
+background-color: var(--primary4);
+display: flex;
+justify-content: space-between;
+align-items: center;
+font-size: 24px;
+font-weight: 700;
+padding: .8rem;
+color: var(--navbar-bg);
+}
+.admin-header a{
+    text-decoration: none;
+    color: var(--navbar-bg);
+    background-color: var(--accent);
+    padding: 10px 16px;
+    border-radius:30px;
+}
+.admin-sidbar{
+    background-color: var(--links-color);
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: fixed;
+    padding-top: 20px;
+    font-size: 22px;
+}
+
+.admin-sidbar a{
+    color: var(--navbar-bg);
+    text-decoration: none;
+    padding: 12px 20px;
+}
+.admin-sidbar a:hover{
+    background: #505b6c;
+}
+.dashboard{
+    margin-left: 240px;
+    padding: 1.5rem;
+}
+.cards{
+    display: flex;
+    gap: 2rem;
+    
+}
+.card{
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: var(--card);
+    box-shadow: var(--shadow);
+    flex: 1;
+}
+.dashboard h1{
+    color: var(--secondary);
+}
+.card p{
+    font-size: 24px;
+}
+.login-box{
+    width: 400px;
+    margin: 3rem auto;
+    background-color: var(--card);
+    box-shadow: var(--shadow);
+    padding: 1.2rem;
+    border-radius: 11px;
+
+}
+.login-box h1{
+color: var(--secondary);
+}
+form input{
+padding: 1rem;
+outline: none;
+border: none;
+border-radius: 11px;
+width: 100%;
+margin-bottom: 1rem;
+background-color: var(--background);
+border: 1px solid gainsboro;
+box-shadow: var(--shadow);
+}
+form label{
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+form button{
+    background-color: var(--primary1);
+    padding: 12px 22px;
+    color: var(--navbar-bg);
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+

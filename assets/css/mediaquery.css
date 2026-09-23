@@ -1,0 +1,220 @@
+@media (max-width: 61.3rem) {
+  .brand {
+    font-size: 14px;
+    font-weight: 700;
+    gap: 7px;
+  }
+  .nav {
+    gap: 13px;
+  }
+}
+
+@media (max-width: 59rem) {
+  .btn-mobile-nav {
+    display: block;
+    z-index: 999;
+  }
+
+  /* =========================
+       LTR - English
+       Sidebar stays on RIGHT
+       ========================= */
+  html[dir="ltr"] .nav {
+    position: fixed;
+    top: 70px;
+    right: 0;
+    left: auto;
+
+    width: 17rem;
+    height: calc(100vh - 70px);
+    margin-top: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5rem;
+
+    background: linear-gradient(
+      135deg,
+      var(--primary2),
+      var(--primary1),
+      var(--primary3)
+    );
+
+    /* Hidden outside RIGHT */
+    transform: translateX(100%);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+      transform 0.5s ease,
+      opacity 0.5s ease,
+      visibility 0.5s ease;
+  }
+
+  /* =========================
+       RTL - Pashto / Dari
+       Sidebar stays on LEFT
+       ========================= */
+  html[dir="rtl"] .nav {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: auto;
+
+    width: 17rem;
+
+    height: calc(100vh - 70px);
+    margin-top: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5rem;
+
+    background: linear-gradient(
+      135deg,
+      var(--primary2),
+      var(--primary1),
+      var(--primary3)
+    );
+
+    /* Hidden outside LEFT */
+    transform: translateX(-100%);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+      transform 0.5s ease,
+      opacity 0.5s ease,
+      visibility 0.5s ease;
+  }
+
+  /* =========================
+       OPEN - English
+       ========================= */
+  html[dir="ltr"] .open-nav .nav {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  /* =========================
+       OPEN - Pashto / Dari
+       ========================= */
+  html[dir="rtl"] .open-nav .nav {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  /* =========================
+       Button icons
+       ========================= */
+
+  .open-nav .btn-mobile-nav .close-icon {
+    display: block;
+  }
+
+  .open-nav .btn-mobile-nav .menue-icon {
+    display: none;
+  }
+
+  .nav a {
+    font-weight: 700;
+    opacity: 0.9;
+    padding: 8px 0;
+  }
+
+  .lang-switch {
+    border: none;
+    margin: 0;
+  }
+}
+@media (max-width: 59rem) {
+  .btn-mobile-nav {
+    display: block;
+    z-index: 999;
+  }
+
+  .nav {
+    background: linear-gradient(
+      135deg,
+      var(--primary2),
+      var(--primary1),
+      var(--primary3)
+    );
+    color: var(--navbar-bg);
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 17rem;
+    height: 100vh;
+    transform: translateX(100%);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 1.5rem;
+    flex-direction: column;
+    z-index: 999;
+    margin-top: 4.9rem;
+    padding-top: 2rem;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: all 0.5s ease-in;
+  }
+
+  .dropdown-content {
+    padding: 0.7rem;
+    right: 1rem;
+  }
+  .lang-switch {
+    border: none;
+    margin: 0;
+  }
+  .open-nav .nav {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(0);
+  }
+  .open-nav .btn-mobile-nav .close-icon {
+    display: block;
+  }
+
+  .open-nav .btn-mobile-nav .menue-icon {
+    display: none;
+  }
+  .nav a {
+    font-weight: 700;
+    opacity: 0.9;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+  }
+}
+@media (max-width: 53rem) {
+  .grid-footer {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .nav-col {
+    grid-row: 1;
+    grid-column: span 2;
+  }
+  .logo-col,
+  .address-col {
+    grid-column: span 3;
+  }
+  .logo-col {
+    align-items: center;
+  }
+}
