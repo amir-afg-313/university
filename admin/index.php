@@ -20,7 +20,7 @@ $gallery = $pdo->query('SELECT COUNT(*) FROM gallery')->fetchColumn();
  <body>
     <?php include 'partials/admin-header.php'  ?>
     <?php include 'partials/admin-sidebar.php'  ?>
-    <main class="dashboard">
+    <main class="dashboard container">
     <h1>Dashboard</h1>
     <div class="cards">
         <div class="card">
@@ -39,3 +39,5 @@ $gallery = $pdo->query('SELECT COUNT(*) FROM gallery')->fetchColumn();
     </main>
  </body>
  </html> 
+
+//

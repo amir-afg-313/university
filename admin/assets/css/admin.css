@@ -55,7 +55,7 @@ color: var(--navbar-bg);
     text-decoration: none;
     color: var(--navbar-bg);
     background-color: var(--accent);
-    padding: 10px 16px;
+    padding: 10px 12px;
     border-radius:30px;
 }
 .admin-sidbar{
@@ -77,8 +77,8 @@ color: var(--navbar-bg);
 .admin-sidbar a:hover{
     background: #505b6c;
 }
-.dashboard{
-    margin-left: 240px;
+.container{
+    margin:20px 20px 20px 240px;
     padding: 1.5rem;
 }
 .cards{
@@ -137,5 +137,39 @@ form button{
     cursor: pointer;
     font-size: 18px;
 }
+
+/*************applications*********/
+.admin-container{
+background-color: var(--card);
+box-shadow: var(--shadow);
+border-radius: 6px;
+}
+.admin-container h1{
+    color: var(--secondary);
+}
+.application-table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  
+}
+.application-table td,th {
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+}
+.application-table tr:nth-child(even){background-color: #f2f2f2;}
+
+.application-table tr:hover {background-color: #ddd;}
+.application-table th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color:var(--primary2);
+  color: white;
+}
+.application-table a{
+    text-decoration: none;
+}
+
 
 
