@@ -1,4 +1,12 @@
-<?php require __DIR__ .'/config/language.php';?>
+<?php require __DIR__ .'/config/language.php';
+require __DIR__ .'/config/db_connection.php';
+$currentLang=$lang;
+$titleField="title_".$currentLang;
+$contentField="content_".$currentLang;
+$stmt=$pdo->prepare("select * from news");
+$stmt->execute();
+$newsItems=$stmt->fetchAll(PDO::FETCH_ASSOC);
+?>
 <!DOCTYPE html>
 <html lang="<?php echo $lang; ?>" dir="<?php echo $dir; ?>">
 <head>
@@ -42,31 +50,18 @@
           <h2><?php echo __t('news.title',$t);?></h2>
         
        <div class="news-grid">
-        <article>
-            <img src="assets/images/pic1 (1).jpg" alt="news-img2" class="news-img">
-           <div class="news-content">
-            <span class="news-date">2026.6.1</span>
-             <a href="news-details.php?id=1"><?php echo __t('news1.title',$t); ?></a>
-            <p><?php echo __t('news1.desc',$t); ?></p>
-           </div>
-        </article>
-      
-        <article>
-            <img src="assets/images/pic1 (2).jpg" alt="news-img2" class="news-img">
-           <div class="news-content">
-            <span class="news-date">2026.6.1</span>
-             <a href="news-details.php?id=2"><?php echo __t('news2.title',$t); ?></a>
-            <p><?php echo __t('news2.desc',$t); ?></p>
-           </div>
-        </article>
-        <article>
-            <img src="assets/images/pic1 (3).jpg" alt="news-img3" class="news-img">
-           <div class="news-content">
-            <span class="news-date">2026.6.1</span>
-             <a href="news-details.php?id=3"><?php echo __t('news3.title',$t); ?></a>
-            <p><?php echo __t('news3.desc',$t); ?></p>
-           </div>
-        </article>
+        <?php 
+            foreach($newsItems as $news):?>
+            <article>
+                <img src="uploads/news/<?php echo htmlspecialchars($news['image']);?>" alt="news-img2" class="news-img">
+                <div class="news-content">
+                    <h3><?php echo htmlspecialchars($news[$titleField]);?></h3>
+                    <p><?php echo nl2br(htmlspecialchars($news[$contentField])) ?></p>
+                    <p class="date"><?php echo date("F g,y",strtotime($news['created_at'])); ?></p>
+                    <a href="news-details.php?id=1" class="news-btn"><?php echo __t('news.readmore',$t); ?></a>
+                </div>
+            </article>
+            <?php endforeach ?>
        </div>
         </section>
     </main>

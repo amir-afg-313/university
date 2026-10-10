@@ -16,8 +16,6 @@ exit;
     }
        $error='invalid email or password';
 
-
-
 }
 
 ?>
