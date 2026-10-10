@@ -1,0 +1,11 @@
+
+# Sensitive credentials
+.env
+secrets.txt
+
+# Dependencies, if used
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
