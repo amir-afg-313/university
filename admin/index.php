@@ -20,20 +20,21 @@ $gallery = $pdo->query('SELECT COUNT(*) FROM gallery')->fetchColumn();
  <body>
     <?php include 'partials/admin-header.php'  ?>
     <?php include 'partials/admin-sidebar.php'  ?>
+    <?php include __DIR__ .'/partials/head.php';?>
     <main class="dashboard container">
-    <h1>Dashboard</h1>
+    <h1><i class="fa-solid fa-gauge-high"></i> Dashboard</h1>
     <div class="cards">
-        <div class="card">
-            <h2><?php echo $applications; ?></h2>
-            <p>Applications</p>
+        <div class="card T_app">
+            <h2><i class="fa-solid fa-file-signature"></i> <?php echo $applications; ?></h2>
+            <p> Total Applications</p>
         </div>
-        <div class="card">
-            <h2><?php echo $news; ?></h2>
-            <p>News Post</p>
+        <div class="card T_post">
+            <h2><i class="fa-solid fa-newspaper"></i> <?php echo $news; ?></h2>
+            <p> Total News Posts</p>
         </div>
-        <div class="card">
-            <h2><?php echo $gallery; ?></h2>
-            <p>Gallery Items</p>
+        <div class="card G_item">
+            <h2><i class="fa-solid fa-images"></i> <?php echo $gallery; ?></h2>
+            <p> Gallery Items</p>
         </div>
     </div>
     </main>

@@ -11,16 +11,17 @@
 </head>
 <body>
 <?php include __DIR__ .'/partials/nav.php';?>
+<?php include __DIR__ .'/partials/head.php';?>
  <main class="admission container">
       
-        <h1><?php echo __t('admissions.title',$t);?></h1>
+        <h1><i class="fa-solid fa-circle-info"></i> <?php echo __t('admissions.title',$t);?></h1>
         <p><?php echo __t('admissions.intro',$t);?></p>
         <div class="admissiom-buttons">
-            <a href="assets/forms/form.pdf" class="btn download-btn" download=""><?php echo __t('admissions.download',$t) ?></a>
-              <a href="apply.php" class="btn apply-btn"><?php echo __t('admissions.apply',$t) ?></a>
+            <a href="assets/forms/form.pdf" class="btn download-btn" download=""><?php echo __t('admissions.download',$t) ?> <i class="fa-solid fa-file-arrow-down"> </i></a>
+              <a href="apply.php" class="btn apply-btn"><?php echo __t('admissions.apply',$t) ?> <i class="fa-solid fa-file-circle-plus"></i></a>
         </div>
         <section class="admission-section">
-       <h2><?php echo __t('admissions.requirements',$t) ?></h2>
+       <h2><i class="fa-solid fa-list-check"></i> <?php echo __t('admissions.requirements',$t) ?></h2>
        <ul>
         <li><?php echo __t('admissions.requirements1',$t) ?></li>
          <li><?php echo __t('admissions.requirements2',$t) ?></li>
@@ -28,7 +29,7 @@
        </ul>
         </section>
          <section class="admission-section">
-       <h2><?php echo __t('admissions.process',$t) ?></h2>
+       <h2><i class="fa-solid fa-route"></i> <?php echo __t('admissions.process',$t) ?></h2>
        <ul>
         <li><?php echo __t('admissions.process.step1',$t) ?></li>
          <li><?php echo __t('admissions.process.step2',$t) ?></li>
@@ -36,7 +37,7 @@
        </ul>
         </section>
         <section class="admission-section">
-       <h2><?php echo __t('admissions.deadline',$t) ?></h2>
+       <h2><i class="fa-solid fa-calendar-days"></i> <?php echo __t('admissions.deadline',$t) ?></h2>
        <ul>
         <li><?php echo __t('admissions.date1',$t) ?></li>
          <li><?php echo __t('admissions.date2',$t) ?></li>

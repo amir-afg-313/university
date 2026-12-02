@@ -30,15 +30,16 @@ exit;
     <script defer src="assets/js/app.js"></script>
 </head>
 <body>
+  <?php include __DIR__ .'/partials/head.php';?>
 <div class="login-box">
-    <h1>Admin panal</h1>
+    <h1><i class="fa-solid fa-user-shield"></i>  Admin panal</h1>
     
     <form method="post">
-        <label id="email">Email</label>
+        <label id="email"><i class="fa-solid fa-envelope"></i>  Email</label>
         <input type="email" name="email" required>
-        <label id="password">Password</label>
+        <label id="password"><i class="fa-solid fa-lock"></i>Password</label>
         <input type="password" name="password" required>
-        <button type="submit">Login</button>
+        <button type="submit"><i class="fa-solid fa-right-to-bracket"></i>Login</button>
 <?php if(!empty($error)): ?>
         <div class="error"><?php echo $error; ?></div>
         <?php endif ?>

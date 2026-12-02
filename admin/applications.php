@@ -1,5 +1,5 @@
 <?php
-
+require'protect.php';
 require '../config/db_connection.php';
 
 
@@ -18,20 +18,21 @@ $applications= $stmt->fetchAll(PDO::FETCH_ASSOC);
  <body>
     <?php include 'partials/admin-header.php'  ?>
     <?php include 'partials/admin-sidebar.php'  ?>
+    <?php include __DIR__ .'/partials/head.php';?>
     <main class="admin-container container">
-    <h1> Submitted Applications</h1>
+    <h1><i class="fa-solid fa-file-circle-check"></i>  Submitted Applications</h1>
    <?php if(count($applications)> 0):?>
-    <table class="application-table">
+    <table class="table">
     <thead>
     <tr>
-      <th>number</th>
-    <th>Full name</th>
-     <th>Phone</th>
-    <th>Email</th>
-    <th>Department</th>
-    <th>Photo</th>
-    <th>Transcritpt</th>
-    <th>Date</th>
+      <th><i class="fa-solid fa-hashtag"></i>number</th>
+    <th><i class="fa-solid fa-user"></i> Full name</th>
+     <th><i class="fa-solid fa-phone"></i> Phone</th>
+    <th><i class="fa-solid fa-envelope"></i> Email</th>
+    <th><i class="fa-solid fa-building-columns"></i> Department</th>
+    <th><i class="fa-solid fa-image"></i>Photo</th>
+    <th><i class="fa-solid fa-file-image"></i>Transcritpt</th>
+    <th><i class="fa-solid fa-calendar-days"></i>Date</th>
     </tr>
     </thead>
 <tbody>
@@ -44,13 +45,13 @@ $applications= $stmt->fetchAll(PDO::FETCH_ASSOC);
       <td><?php echo htmlspecialchars($app['department']);?></td>
       <td>
          <?php if($app['photo']): ?>
-            <a href="../<?php echo htmlspecialchars($app['photo'])?>" class="download_link" target="_blank">View</a>
+            <a href="../<?php echo htmlspecialchars($app['photo'])?>" class="download_link" target="_blank"><i class="fa-solid fa-eye"></i></a>
             <?php else: ?>
             <?php endif; ?>
       </td>
        <td>
          <?php if($app['transcript']): ?>
-            <a href="../<?php echo htmlspecialchars($app['transcript'])?>" class="download_link" target="_blank">View</a>
+            <a href="../<?php echo htmlspecialchars($app['transcript'])?>" class="download_link" target="_blank"><i class="fa-solid fa-file-image"></i> </a>
             <?php else: ?>
             <?php endif; ?>
       </td>

@@ -22,6 +22,7 @@ $newsItems=$stmt->fetchAll(PDO::FETCH_ASSOC);
 </head>
 <body>
 <?php include __DIR__ .'/partials/nav.php';?>
+<?php include __DIR__ .'/partials/head.php';?>
     <main class="news-page container">
          <h1><?php echo __t('news.title',$t);?></h1>
         <p class="intro"><?php echo __t('news.intro',$t);?></p>

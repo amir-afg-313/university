@@ -17,7 +17,7 @@
   </div>
 
   <div class="address-col">
-<p class="footer-heading">Contact us</p>
+<p class="footer-heading">Contact us <i class="fa-solid fa-headset"></i></p>
 <address class="contacts">
   <p>zone number 15, kandahar city Afghanistan</p>
   <p><a class="footer-links number" href="tel:930704238796">+930704238796</a><br>
@@ -26,7 +26,7 @@
   </div>
 
   <nav class="nav-col">
-    <p class="footer-heading">Account</p>
+    <p class="footer-heading">Account <i class="fa-solid fa-circle-user"></i></p>
     <ul class="footer-nav">
       <li><a class="footer-links"  href="#">creat account</a></li>
       <li><a class="footer-links" href="#">sign in</a></li>
@@ -37,7 +37,7 @@
 
   
   <nav class="nav-col">
-    <p class="footer-heading">Related links</p>
+    <p class="footer-heading">Related links <i class="fa-solid fa-link"></i></p>
     <ul class="footer-nav">
       <li><a class="footer-links" href="#">kandahar University</a></li>
       <li><a class="footer-links" href="#">Kabul University</a></li>
@@ -47,7 +47,7 @@
   </nav>
 
   <nav class="nav-col">
-    <p class="footer-heading">Resurces</p>
+    <p class="footer-heading">Resurces <i class="fa-solid fa-book-open"></i></p>
     <ul class="footer-nav">
       <li><a class="footer-links" href="#">recipes directory</a></li>
       <li><a class="footer-links" href="#">Help center</a></li>

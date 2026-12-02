@@ -53,9 +53,9 @@ if ($_SERVER['REQUEST_METHOD']=='POST') {
  <body>
     <?php include 'partials/admin-header.php'  ?>
     <?php include 'partials/admin-sidebar.php'  ?>
-
+<?php include __DIR__ .'/partials/head.php';?>
      <main class="admin-container container news-form">
-    <h1>Add new news</h1>
+    <h1><i class="fa-solid fa-file-circle-plus"></i> Add new news</h1>
     <?php if ($succes): ?> <div id="successPopup" class="popup-message popup-success">
     <?php echo htmlspecialchars($succes); ?> </div> <?php endif; ?>
     <?php if ($error): ?> <div id="errorPopup" class="popup-message popup-error">
@@ -85,7 +85,7 @@ if ($_SERVER['REQUEST_METHOD']=='POST') {
         <label for="image">Image</label>
         <input type="file" name="image" required>
 
-        <button type="submit">Publish News</button>
+        <button type="submit"><i class="fa-solid fa-circle-check"></i> Publish News</button>
        
          </form>
     </main>

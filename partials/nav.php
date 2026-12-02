@@ -18,17 +18,22 @@ function link_with_lang($file,$lang){
            <a href="<?php echo link_with_lang('about.php',$lang);?>" class="<?php echo $current=='about.php'?'active':''; ?>">
             <?php echo __t('nav.about',$t,'About'); ?></a>
            <div class="drop-down">
-            <a href="#" class="department"><?php echo __t('nav.depts',$t,'Departments'); ?></a>
+            <a href="#" class="department"><i class="fa-solid"></i><?php echo __t('nav.depts',$t,'Departments'); ?></a>
             <div class="dropdown-content">
                 <a href="dep-SoftEng.php" class="<?php echo $current=='dep-SoftEng.php'?'active':''; ?>">
+                     <i class="fa-solid fa-laptop-code"></i>
                 <?php echo __t('dep.SoftEng',$t); ?></a>
                 <a href="dep-Network.php" class="<?php echo $current=='dep-Network.php'?'active':''; ?>">
+                     <i class="fa-solid fa-network-wired"></i>
                 <?php echo __t('dep.Network',$t); ?></a>
                 <a href="dep-Database.php" class="<?php echo $current=='dep-Database.php'?'active':''; ?>">
+                     <i class="fa-solid fa-database"></i>
                 <?php echo __t('dep.database',$t); ?></a>
                 <a href="dep-AI.php" class="<?php echo $current=='dep-AI.php'?'active':''; ?>">
+                     <i class="fa-solid fa-brain"></i>
                 <?php echo __t('dep.AI',$t); ?></a>
                 <a href="dep-Math.php" class="<?php echo $current=='dep-Math.php'?'active':''; ?>">
+                     <i class="fa-solid fa-calculator"></i>
                 <?php echo __t('dep.Math',$t); ?></a>
             </div>
            </div>
@@ -38,6 +43,7 @@ function link_with_lang($file,$lang){
            <a href="gallery.php"><?php echo __t('nav.gallary',$t,'Gallery'); ?></a>
            <a href="contact.php"><?php echo __t('nav.contact',$t,'Contects'); ?></a>
            <div class="lang-switch">
+           
             <a href="?lang=en"><?php echo __t('lang.en',$t,'EN'); ?></a>
             <a href="?lang=ps"><?php echo __t('lang.ps',$t,'PS'); ?></a>
             <a href="?lang=fa"><?php echo __t('lang.fa',$t,'FA'); ?></a>

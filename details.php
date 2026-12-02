@@ -1,4 +1,5 @@
 <?php require __DIR__ .'/config/language.php';
+include __DIR__ .'/partials/head.php';
 
 $id=$_GET['id'] ?? 'null';
 

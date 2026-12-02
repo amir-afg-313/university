@@ -11,6 +11,7 @@
 </head>
 <body>
 <?php include __DIR__ .'/partials/nav.php';?>
+<?php include __DIR__ .'/partials/head.php';?>
  <main class="dep-page">
         <section class="d-hero">
             <img class="d-hero-img hero-pic" src="assets/images/bg (2).jpg" alt="dept-hero-pic">
@@ -23,7 +24,7 @@
     
          <h2 class="title"><?php echo __t('dep.ai.title',$t,"your are wellcome"); ?></h2>
          <p class="message"><?php echo __t('dep.ai.desc',$t); ?></p>
-          <h2 class="subject-heading"><?php echo __t('subjects',$t); ?></h2>
+          <h2 class="subject-heading"><i class="fa-solid fa-book-open"></i> <?php echo __t('subjects',$t); ?></h2>
          <ul class="subject-list">
         <?php
        for ($i=0; $i <7; $i++) {

@@ -11,44 +11,45 @@
 </head>
 <body>
 <?php include __DIR__ .'/partials/nav.php';?>
+<?php include __DIR__ .'/partials/head.php';?>
  <main class="contact container">
       
         <h1><?php echo __t('contact.titel',$t);?></h1>
         <p class="intro"><?php echo __t('contact.subtitel',$t);?></p>
         
        <section class="contact-info">
-        <h2><?php echo __t('contact.info',$t);?></h2>
+        <h2><i class="fa-solid fa-building-columns"></i> <?php echo __t('contact.info',$t);?></h2>
        <ul>
-        <li><?php echo __t('contact.address',$t);?></li>
-        <li><?php echo __t('contact.email',$t);?></li>
-        <li><?php echo __t('contact.phone',$t);?></li>
+        <li><i class="fa-solid fa-location"></i> <?php echo __t('contact.address',$t);?></li>
+        <li><i class="fa-solid fa-envelope"></i> <?php echo __t('contact.email',$t);?></li>
+        <li><i class="fa-solid fa-phone"></i> <?php echo __t('contact.phone',$t);?></li>
        </ul>
        </section>
        <section class="map">
-       <h2><?php echo __t('contact.map',$t);?></h2>
+       <h2><i class="fa-solid fa-location-dot"></i> <?php echo __t('contact.map',$t);?></h2>
        <iframe src="" frameborder="0" width="100%" height="300px"></iframe>
        </section>
        <section class="contact-form">
-        <h2><?php echo __t('contact.fromtitle',$t);?></h2>
+        <h2> <i class="fa-solid fa-paper-plane"></i> <?php echo __t('contact.fromtitle',$t);?></h2>
        <div class="form-div">
          <form post="" action="">
 
              <div class="name">
-            <label for="name"><?php echo __t('contact.name',$t);?></label>
+            <label for="name"><i class="fa-solid fa-user"></i> <?php echo __t('contact.name',$t);?></label>
             <input type="text" name="name"  required>
             </div>
 
             <div class="email">
-                <label for="email"><?php echo __t('contact.fromEmail',$t);?></label>
+                <label for="email"><i class="fa-solid fa-at"></i> <?php echo __t('contact.fromEmail',$t);?></label>
                 <input type='email' name="email"  required>
             </div>
          
 
            <div class="message">
-             <label for="message"><?php echo __t('contact.message',$t);?></label>
+             <label for="message"><i class="fa-solid fa-message"></i><?php echo __t('contact.message',$t);?></label>
             <textarea type="text" name="message" rows="7" required sizeof></textarea>
            </div>
-            <button type="submit" class="cta"><?php echo __t('contact.send',$t);?></button>
+            <button type="submit" class="cta"><i class="fa-solid fa-comments"></i> <?php echo __t('contact.send',$t);?></button>
         </form>
        </div>
        </section>

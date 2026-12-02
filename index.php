@@ -19,17 +19,31 @@ $newsItems=$stmt->fetchAll(PDO::FETCH_ASSOC);
     <script defer src="assets/js/app.js"></script>
 </head>
 <body>
+<?php include __DIR__ .'/partials/head.php';?>
 <?php include __DIR__ .'/partials/nav.php';?>
     <main>
-        <section class="hero">
+        
+<section class="hero">
+    <div class="hero_overlay"></div>
 
-            <div class="hero_text">
-                <h1><?php echo __t('hero.titel',$t,'Welcome to Computer Science faculity');?></h1>
-                <p><?php echo __t('hero.tagline',$t,'Quality Education for every one.');?></p>
-                
-            </div>
-            <a href="#"><?php echo __t('cta.learnmore',$t,'Learn More');?></a>
-        </section>
+    <div class="hero_content">
+        <div class="hero_text">
+            <h1>
+                <?php echo __t('hero.titel', $t, 'Welcome to Computer Science Faculty'); ?>
+            </h1>
+
+            <p>
+                <?php echo __t('hero.tagline', $t, 'Quality Education for Everyone.'); ?>
+            </p>
+        </div>
+
+        <a href="#about" class="hero_btn">
+            <?php echo __t('cta.learnmore', $t, 'Learn More'); ?>
+            <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
         <section class="chancellor container">
         <h2 class="title"><?php echo __t('chancellor.title',$t,"Chancellor's Message"); ?></h2>
                 <div class="message_box">
@@ -38,7 +52,7 @@ $newsItems=$stmt->fetchAll(PDO::FETCH_ASSOC);
                 </div>
         </section>
         <section class="announcements container">
-        <h2><?php echo __t('announcments.title',$t);?></h2>
+        <h2><?php echo __t('announcments.title',$t);?><i class="fa-solid fa-bullhorn"></i></h2>
         <ul>
             <li id="ann1"><a href="details.php?id=ann1"><?php echo __t('ann1.title',$t);?></a></li>
             <li id="ann2"><a href="details.php?id=ann2"><?php echo __t('ann2.title',$t);?></a></li>

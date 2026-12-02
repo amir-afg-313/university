@@ -14,6 +14,7 @@
 </head>
 <body>
 <?php include __DIR__ .'/partials/nav.php';?>
+<?php include __DIR__ .'/partials/head.php';?>
     <main class="gallery-page container">
          <h1><?php echo __t('gallery.title',$t,'University gallery');?></h1>
         <p class="intro"><?php echo __t('gallery.subtitle',$t,'Explore our compus life and event');?></p>

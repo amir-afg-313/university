@@ -1,4 +1,5 @@
 <?php require __DIR__ .'/config/language.php';
+ include __DIR__ .'/partials/head.php';
 
 $id=isset($_GET['id'])? intval($_GET['id']):1;
 $newsData=[

@@ -37,7 +37,7 @@ body {
     "Noto Naskh Arabic",
     Arial,
     sans-serif;
-  background-color: var(--bg);
+  background-color:#f8f9fc;
   color: var(--text);
   line-height: 1.6;
 }
@@ -93,9 +93,30 @@ color: var(--navbar-bg);
     text-align: center;
     padding: 20px;
     border-radius: 8px;
-    background-color: var(--card);
     box-shadow: var(--shadow);
     flex: 1;
+    color: #25213a;
+}
+
+.T_app{
+background-color: #F3edff;
+
+}
+.T_app h2{
+    color: #7044cc;
+}
+.T_post{
+background-color: #eaf3ff;
+
+}
+.T_post h2{
+    color: #2878d0;
+}
+.G_item{
+background-color: #fff3e5;
+}
+.G_item h2{
+    color: #e58a22;
 }
 .dashboard h1{
     color: var(--secondary);
@@ -151,20 +172,20 @@ border-radius: 6px;
 .admin-container h1{
     color: var(--secondary);
 }
-.application-table {
+.table {
   font-family: Arial, Helvetica, sans-serif;
   border-collapse: collapse;
   width: 100%;
   
 }
-.application-table td,th {
+.table td,th {
   border-bottom: 1px solid #ddd;
   padding: 12px;
 }
-.application-table tr:nth-child(even){background-color: #f2f2f2;}
+.applitable tr:nth-child(even){background-color: #f2f2f2;}
 
-.application-table tr:hover {background-color: #ddd;}
-.application-table th {
+.table tr:hover {background-color: #ddd;}
+.table th {
   padding-top: 12px;
   padding-bottom: 12px;
   text-align: left;
@@ -284,4 +305,398 @@ box-sizing: border-box;
 
     }
 
+}
+
+/***********icons***********/
+.fa-trash{
+    color: red;
+    font-size: 20px;
+}
+.fa-edit{
+    color: blue;
+    font-size: 20px;
+}
+/****************edit news page design*******/
+
+/* News Image Section */
+
+.news-image-section {
+    margin: 25px 0;
+}
+
+.section-label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+/* Current Image Card */
+
+.image-preview-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 16px;
+    background: #f8f7fc;
+    border: 1px solid #e8e3f2;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.image-preview {
+    width: 130px;
+    height: 100px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #eee9f7;
+}
+
+.image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.no-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #777;
+}
+
+.image-details h4 {
+    margin: 0 0 7px;
+    font-size: 15px;
+    color: #333;
+}
+
+.image-details p {
+    margin: 0 0 9px;
+    font-size: 13px;
+    color: #777;
+    overflow-wrap: anywhere;
+}
+
+.image-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e7f8ed;
+    color: #21834a;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Upload Area */
+
+.upload-area {
+    position: relative;
+    border: 2px dashed #c9b9e8;
+    border-radius: 12px;
+    background: #faf8ff;
+    transition: 0.3s ease;
+}
+
+.upload-area:hover {
+    border-color: #7A4DE0;
+    background: #f4efff;
+}
+
+.upload-label {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    cursor: pointer;
+    padding: 20px;
+    text-align: center;
+}
+
+.upload-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eee7fc;
+    color: #7A4DE0;
+    font-size: 24px;
+}
+
+.upload-label strong {
+    color: #4721A8;
+    font-size: 15px;
+}
+
+.upload-label span:not(.upload-icon) {
+    font-size: 13px;
+    color: #777;
+}
+
+.upload-label small {
+    color: #999;
+    font-size: 11px;
+}
+
+.upload-area input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+    .image-preview-card {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .image-preview {
+        width: 100px;
+        height: 85px;
+    }
+}
+/*   success message*/
+/* Success Alert */
+
+.success-alert {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+    border-left: 5px solid #16a34a;
+    border-radius: 10px;
+    position: relative;
+}
+
+.success-icon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dcfce7;
+    border-radius: 50%;
+}
+
+.success-check {
+    font-size: 21px;
+    font-weight: bold;
+    font-style: normal;
+    color: #16a34a;
+}
+
+.success-content strong {
+    display: block;
+    color: #166534;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.success-content p {
+    margin: 0;
+    color: #15803d;
+    font-size: 13px;
+}
+
+.alert-close {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    color: #15803d;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* date design*/
+/* Professional Date Input */
+
+.date-group {
+    margin: 22px 0;
+}
+
+.date-group label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.date-label-icon {
+    color: #7A4DE0;
+    font-size: 19px;
+}
+
+.date-input-wrapper {
+    position: relative;
+}
+
+.date-input-wrapper input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #ded7eb;
+    border-radius: 9px;
+    background: #fff;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.date-input-wrapper input:hover {
+    border-color: #a78bdb;
+}
+
+.date-input-wrapper input:focus {
+    border-color: #7A4DE0;
+    box-shadow: 0 0 0 3px rgba(122, 77, 224, 0.12);
+}
+
+.date-group small {
+    display: block;
+    margin-top: 8px;
+    color: #888;
+    font-size: 12px;
+}
+
+/* image delte button */
+
+/* News Action Buttons */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+/* Common Button Style */
+
+.action-buttons .btn-sm {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+/* Edit Button */
+
+.action-buttons .edit {
+    background: #f0ebff;
+    color: #7040c5;
+    border: 1px solid #ded1ff;
+}
+
+.action-buttons .edit:hover {
+    background: #7040c5;
+    border-color: #7040c5;
+    transform: translateY(-2px);
+}
+
+/* Delete Button */
+
+.action-buttons .delete {
+    background: #fff1f2;
+    color: #dc2626;
+    border: 1px solid #fecdd3;
+}
+
+.action-buttons .delete:hover {
+
+    color: #fff;
+    border-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* Remove default form spacing */
+
+.action-buttons form {
+    margin: 0;
+    padding: 0;
+}
+/* deletion success message */
+/* Success Notification */
+
+.success-alert {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+    border-left: 5px solid #16a34a;
+    border-radius: 10px;
+
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.success-alert.hide {
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+.success-icon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dcfce7;
+    border-radius: 50%;
+    color: #16a34a;
+}
+
+.success-content strong {
+    display: block;
+    color: #166534;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.success-content p {
+    margin: 0;
+    color: #15803d;
+    font-size: 13px;
+}
+
+.alert-close {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    color: #15803d;
+    font-size: 23px;
+    cursor: pointer;
 }

@@ -11,6 +11,7 @@
 </head>
 <body>
 <?php include __DIR__ .'/partials/nav.php';?>
+<?php include __DIR__ .'/partials/head.php';?>
  <main class="container admission apply-page">
       
         <h1><?php echo __t('apply.title',$t);?></h1>
